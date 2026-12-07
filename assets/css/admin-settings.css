@@ -1,0 +1,168 @@
+/**
+ * Admin Settings - Dandra
+ */
+
+.dandra-admin-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.dandra-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #dcdcde;
+    padding-bottom: 0;
+}
+
+.dandra-tab {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #f0f0f1;
+    color: #1d2327;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid #dcdcde;
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+    transition: 0.15s;
+}
+
+.dandra-tab:hover {
+    background: #e8e8ea;
+}
+
+.dandra-tab.active {
+    background: #C5A059;
+    border-color: #C5A059;
+    color: #fff;
+}
+
+.dandra-form {
+    max-width: 960px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 0 8px 8px 8px;
+    padding: 24px;
+}
+
+.dandra-section-title {
+    font-size: 16px;
+    margin: 28px 0 6px;
+    padding: 10px 14px;
+    background: #f6f7f7;
+    border-left: 4px solid #C5A059;
+}
+
+.dandra-section-title:first-of-type {
+    margin-top: 0;
+}
+
+.dandra-field {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.dandra-field-label {
+    flex: 0 0 260px;
+    font-weight: 600;
+    padding-top: 4px;
+}
+
+.dandra-field-input {
+    flex: 1 1 300px;
+}
+
+.dandra-image-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.dandra-image-preview {
+    width: 120px;
+    height: 80px;
+    display: grid;
+    place-items: center;
+    background: #f0f0f1;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.dandra-image-preview img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.dandra-products-picker {
+    max-width: 480px;
+}
+
+.dandra-product-search {
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.dandra-product-list {
+    max-height: 260px;
+    overflow-y: auto;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    padding: 8px;
+    background: #fff;
+}
+
+.dandra-product-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px;
+    margin: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.dandra-product-item:hover {
+    background: #f0f6fb;
+}
+
+.hidden {
+    display: none !important;
+}
+
+@media (max-width: 782px) {
+    .dandra-field-label {
+        flex-basis: 100%;
+        padding-top: 0;
+    }
+}
+
+
+/* ========================================
+   Pickers de categorias (menu com submenus)
+   ======================================== */
+
+.dandra-cat-picker .dandra-product-item,
+.dandra-cats-picker .dandra-product-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dandra-cats-counter {
+    margin: 4px 0 6px;
+    font-weight: 600;
+}
+
+.dandra-cats-counter.dandra-cats-limit {
+    color: #d63638;
+}

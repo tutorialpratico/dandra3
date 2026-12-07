@@ -1,0 +1,327 @@
+/* ======================================================================
+   Dandra - Preco no Pix + Parcelamento Asaas
+   Carregado depois de extras.css / woocommerce.css / home.css
+   ====================================================================== */
+
+:root {
+    --dandra-pix: #11998E;
+    --dandra-pix-dark: #0B7D6F;
+    --dandra-pix-soft: rgba(17, 153, 142, 0.10);
+}
+
+.dandra-pd {
+    margin: 6px 0 0;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: var(--muted, #6E6A63);
+}
+
+.dandra-pd p {
+    margin: 0 0 4px;
+}
+
+.dandra-pd strong,
+.dandra-pd b {
+    font-weight: 800;
+}
+
+.dandra-pd-from,
+.dandra-pd-qty,
+.dandra-pd-method,
+.dandra-pd-pix-label,
+.dandra-pd-plan-note {
+    color: var(--muted, #6E6A63);
+    font-size: 0.92em;
+    font-weight: 400;
+}
+
+.dandra-pd-qty {
+    margin-left: 4px;
+    font-style: italic;
+}
+
+/* ----------------------------------------------------------------------
+   Badge e linha do Pix
+   ---------------------------------------------------------------------- */
+
+.dandra-pd-pix {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.dandra-pd-pix-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: var(--dandra-pix);
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 900;
+    letter-spacing: 0.6px;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.dandra-pd-pix-price {
+    color: var(--dandra-pix-dark);
+    font-size: 1.02rem;
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+.dandra-pd-pix-price .woocommerce-Price-amount,
+.dandra-pd-pix-price bdi {
+    color: inherit;
+    font-weight: inherit;
+}
+
+.dandra-pd-pix-off {
+    display: inline-flex;
+    align-items: center;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: var(--dandra-pix-soft);
+    color: var(--dandra-pix-dark);
+    font-size: 0.7rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+/* ----------------------------------------------------------------------
+   Parcelamento
+   ---------------------------------------------------------------------- */
+
+.dandra-pd-installments {
+    color: var(--success, #2E7D32);
+    font-weight: 700;
+}
+
+.dandra-pd-installments .woocommerce-Price-amount,
+.dandra-pd-installments bdi {
+    color: inherit;
+    font-weight: inherit;
+}
+
+.dandra-pd-installments-extra {
+    color: var(--muted, #6E6A63);
+}
+
+.dandra-pd-method {
+    margin-left: 4px;
+}
+
+/* Lista completa (somente pagina de produto) */
+
+.dandra-pd-plans {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line, #E7E2D9);
+}
+
+.dandra-pd-plans summary {
+    cursor: pointer;
+    color: var(--primary, #1A1A1A);
+    font-size: 0.82rem;
+    font-weight: 800;
+    list-style: none;
+}
+
+.dandra-pd-plans summary::-webkit-details-marker {
+    display: none;
+}
+
+.dandra-pd-plans summary::after {
+    content: ' \25BE';
+    color: var(--accent, #C5A059);
+}
+
+.dandra-pd-plans[open] summary::after {
+    content: ' \25B4';
+}
+
+.dandra-pd-plans-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 6px 12px;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dandra-pd-plans-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 7px 10px;
+    border: 1px solid var(--line, #E7E2D9);
+    border-radius: 9px;
+    background: var(--soft, #F9F8F6);
+    color: var(--ink, #121212);
+    font-size: 0.78rem;
+}
+
+.dandra-pd-plans-list li span:first-child {
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.dandra-pd-plan-note {
+    white-space: nowrap;
+}
+
+/* ----------------------------------------------------------------------
+   Pagina de produto (bloco destacado)
+   ---------------------------------------------------------------------- */
+
+.dandra-price-wrapper .dandra-pd-host {
+    margin: -4px 0 16px;
+}
+
+.dandra-pd--single {
+    font-size: 0.9rem;
+}
+
+.dandra-pd--single .dandra-pd-pix {
+    gap: 10px;
+    padding: 12px 14px;
+    border: 1px solid rgba(17, 153, 142, 0.28);
+    border-radius: 12px;
+    background: linear-gradient(90deg, var(--dandra-pix-soft), rgba(255, 255, 255, 0));
+}
+
+.dandra-pd--single .dandra-pd-pix-badge {
+    padding: 3px 9px;
+    font-size: 0.72rem;
+}
+
+.dandra-pd--single .dandra-pd-pix-price {
+    font-size: 1.25rem;
+}
+
+.dandra-pd--single .dandra-pd-installments {
+    margin-top: 8px;
+    font-size: 0.94rem;
+}
+
+.dandra-pd--single .dandra-pd-installments-extra {
+    margin-top: 2px;
+    font-size: 0.84rem;
+}
+
+/* ----------------------------------------------------------------------
+   Cards (home + loop da loja)
+   ---------------------------------------------------------------------- */
+
+.product-info .dandra-pd,
+.woocommerce ul.products li.product .dandra-pd,
+.product-grid .dandra-pd,
+.latest-grid .dandra-pd {
+    margin-top: 5px;
+    font-size: 0.74rem;
+}
+
+.product-info .dandra-pd-pix-badge,
+.woocommerce ul.products li.product .dandra-pd-pix-badge,
+.product-grid .dandra-pd-pix-badge,
+.latest-grid .dandra-pd-pix-badge {
+    padding: 1px 5px;
+    font-size: 0.6rem;
+}
+
+.product-info .dandra-pd-pix-price,
+.woocommerce ul.products li.product .dandra-pd-pix-price,
+.product-grid .dandra-pd-pix-price,
+.latest-grid .dandra-pd-pix-price {
+    font-size: 0.88rem;
+}
+
+.product-info .dandra-pd-pix-off,
+.woocommerce ul.products li.product .dandra-pd-pix-off,
+.product-grid .dandra-pd-pix-off,
+.latest-grid .dandra-pd-pix-off {
+    font-size: 0.64rem;
+}
+
+.product-info .dandra-pd-qty,
+.woocommerce ul.products li.product .dandra-pd-qty,
+.product-grid .dandra-pd-qty,
+.latest-grid .dandra-pd-qty {
+    display: none;
+}
+
+/* Mantem compatibilidade com o texto antigo caso algum template ainda o use */
+.price-wrapper .installment,
+.dandra-product-summary .installment-info {
+    color: var(--muted, #6E6A63);
+}
+
+/* ----------------------------------------------------------------------
+   Diagnostico [dandra_precos_debug]
+   ---------------------------------------------------------------------- */
+
+.dandra-pd-debug {
+    margin: 20px 0;
+    padding: 16px 18px;
+    border: 1px solid var(--line, #E7E2D9);
+    border-radius: 12px;
+    background: #fff;
+    color: var(--ink, #121212);
+    font-size: 0.85rem;
+    overflow-x: auto;
+}
+
+.dandra-pd-debug h3 {
+    margin: 0 0 12px;
+    font-size: 1rem;
+}
+
+.dandra-pd-debug table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.dandra-pd-debug th,
+.dandra-pd-debug td {
+    padding: 6px 8px;
+    border-bottom: 1px solid var(--line, #E7E2D9);
+    text-align: left;
+    vertical-align: top;
+}
+
+.dandra-pd-debug th {
+    width: 260px;
+    color: var(--muted, #6E6A63);
+    font-weight: 700;
+}
+
+.dandra-pd-debug p {
+    margin: 12px 0 0;
+    color: var(--muted, #6E6A63);
+}
+
+/* ----------------------------------------------------------------------
+   Responsivo
+   ---------------------------------------------------------------------- */
+
+@media (max-width: 768px) {
+    .dandra-pd--single .dandra-pd-pix {
+        padding: 10px 12px;
+    }
+
+    .dandra-pd--single .dandra-pd-pix-price {
+        font-size: 1.1rem;
+    }
+
+    .dandra-pd-plans-list {
+        grid-template-columns: 1fr;
+    }
+
+    .dandra-pd-debug th {
+        width: 160px;
+    }
+}

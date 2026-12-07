@@ -1,0 +1,431 @@
+# Copyright (C) 2026 Dandra
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dandra 1.0.0\n"
+"Report-Msgid-Bugs-To: https://seusite.com.br\n"
+"POT-Creation-Date: 2026-09-17 07:43:00-03:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: dandra\n"
+
+#. Theme Name of the theme
+msgid "Dandra"
+msgstr ""
+
+#. Description of the theme
+msgid "Tema customizado para e-commerce sexyshop. Design moderno, focado em conversão e performance."
+msgstr ""
+
+#. Author of the theme
+msgid "Dandra"
+msgstr ""
+
+#: functions.php:44
+msgid "Menu Principal"
+msgstr ""
+
+#: functions.php:45
+msgid "Menu Mobile"
+msgstr ""
+
+#: functions.php:46
+msgid "Footer - Institucional"
+msgstr ""
+
+#: functions.php:47
+msgid "Footer - Atendimento"
+msgstr ""
+
+#: functions.php:48
+msgid "Footer - Minha Conta"
+msgstr ""
+
+#: functions.php:67
+msgid "Sidebar Blog"
+msgstr ""
+
+#: functions.php:69
+msgid "Sidebar para páginas de blog"
+msgstr ""
+
+#: functions.php:78
+msgid "Footer Widget 1"
+msgstr ""
+
+#: functions.php:80
+msgid "Primeira coluna do footer"
+msgstr ""
+
+#: functions.php:89
+msgid "Footer Widget 2"
+msgstr ""
+
+#: functions.php:91
+msgid "Segunda coluna do footer"
+msgstr ""
+
+#: functions.php:100
+msgid "Footer Widget 3"
+msgstr ""
+
+#: functions.php:102
+msgid "Terceira coluna do footer"
+msgstr ""
+
+#: functions.php:186
+msgid "Adicionando..."
+msgstr ""
+
+#: functions.php:187
+msgid "Adicionado!"
+msgstr ""
+
+#: functions.php:188
+msgid "Adicionar ao carrinho"
+msgstr ""
+
+#: functions.php:189
+msgid "Erro"
+msgstr ""
+
+#: header.php:20
+msgid "Pular para o conteúdo"
+msgstr ""
+
+#: template-parts/header/main-header.php:22
+msgid "dandra, página inicial"
+msgstr ""
+
+#: template-parts/header/main-header.php:39
+msgid "Minha conta"
+msgstr ""
+
+#: template-parts/header/main-header.php:46
+msgid "Atendimento"
+msgstr ""
+
+#: template-parts/header/main-header.php:49
+msgid "Carrinho"
+msgstr ""
+
+#: template-parts/header/main-header.php:64
+msgid "Abrir menu"
+msgstr ""
+
+#: template-parts/header/navigation.php:10
+msgid "Navegação principal"
+msgstr ""
+
+#: template-parts/home/hero-slider.php:66
+msgid "Destaques da loja"
+msgstr ""
+
+#: template-parts/home/hero-slider.php:90
+msgid "Slide anterior"
+msgstr ""
+
+#: template-parts/home/hero-slider.php:93
+msgid "Ir ao slide %d"
+msgstr ""
+
+#: template-parts/home/hero-slider.php:95
+msgid "Próximo slide"
+msgstr ""
+
+#: template-parts/home/products.php:42
+msgid "Mais desejados"
+msgstr ""
+
+#: template-parts/home/products.php:43
+msgid "Os favoritos de quem busca bem-estar e novas experiências."
+msgstr ""
+
+#: template-parts/home/products.php:46
+msgid "Ver todos"
+msgstr ""
+
+#: template-parts/components/product-card.php:67
+msgid "ou %dx de %s sem juros"
+msgstr ""
+
+#: template-parts/components/product-card.php:92
+msgid "BEST SELLER"
+msgstr ""
+
+#: template-parts/home/categories.php:35
+msgid "Explore por categoria"
+msgstr ""
+
+#: template-parts/home/categories.php:36
+msgid "Uma seleção para cada momento e desejo."
+msgstr ""
+
+#: template-parts/components/category-card.php:23
+msgid "Ver produtos"
+msgstr ""
+
+#: template-parts/home/benefits.php:19
+msgid "Entrega discreta"
+msgstr ""
+
+#: template-parts/home/benefits.php:20
+msgid "Em embalagem sem identificação"
+msgstr ""
+
+#: template-parts/home/benefits.php:31
+msgid "Até 12x sem juros"
+msgstr ""
+
+#: template-parts/home/benefits.php:32
+msgid "Nos cartões selecionados"
+msgstr ""
+
+#: template-parts/home/benefits.php:43
+msgid "Troca facilitada"
+msgstr ""
+
+#: template-parts/home/benefits.php:44
+msgid "Em até 7 dias"
+msgstr ""
+
+#: template-parts/home/benefits.php:55
+msgid "Compra segura"
+msgstr ""
+
+#: template-parts/home/benefits.php:56
+msgid "Dados protegidos"
+msgstr ""
+
+#: template-parts/home/promo.php:14
+msgid "Oferta por tempo limitado"
+msgstr ""
+
+#: template-parts/home/promo.php:15
+msgid "Até 50% OFF em itens selecionados."
+msgstr ""
+
+#: template-parts/home/promo.php:16
+msgid "Produtos especiais para você se cuidar, se conhecer e viver seus momentos com mais intensidade."
+msgstr ""
+
+#: template-parts/home/promo.php:17
+msgid "Ver ofertas"
+msgstr ""
+
+#: template-parts/home/newsletter.php:12
+msgid "Receba novidades e 10% OFF"
+msgstr ""
+
+#: template-parts/home/newsletter.php:13
+msgid "Cadastre-se e receba seu cupom para a primeira compra."
+msgstr ""
+
+#: template-parts/home/newsletter.php:15
+msgid "Seu melhor e-mail"
+msgstr ""
+
+#: template-parts/home/newsletter.php:17
+msgid "Quero meu cupom"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:24
+msgid "Uma loja acolhedora e discreta para você explorar prazer, autocuidado e bem-estar no seu tempo."
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:36
+msgid "Institucional"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:46
+msgid "Sobre nós"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:47
+msgid "Blog"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:48
+msgid "Trabalhe conosco"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:49
+msgid "Política de privacidade"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:65
+msgid "Atendimento"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:75
+msgid "Central de ajuda"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:76
+msgid "Prazos de entrega"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:77
+msgid "Trocas e devoluções"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:78
+msgid "Fale pelo WhatsApp"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:94
+msgid "Minha conta"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:104
+msgid "Entrar / cadastrar"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:105
+msgid "Meus pedidos"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:106
+msgid "Meu carrinho"
+msgstr ""
+
+#: template-parts/footer/footer-widgets.php:107
+msgid "Rastrear pedido"
+msgstr ""
+
+#: template-parts/footer/footer-bottom.php:13
+msgid "Todos os direitos reservados."
+msgstr ""
+
+#: template-parts/footer/footer-bottom.php:14
+msgid "Compra segura · Pix · Cartões · Boleto"
+msgstr ""
+
+#: template-parts/components/mobile-nav.php:10
+msgid "Menu mobile"
+msgstr ""
+
+#: template-parts/components/mobile-nav.php:17
+msgid "Início"
+msgstr ""
+
+#: template-parts/components/mobile-nav.php:27
+msgid "Categorias"
+msgstr ""
+
+#: template-parts/components/mobile-nav.php:37
+msgid "Atendimento"
+msgstr ""
+
+#: template-parts/components/mobile-nav.php:46
+msgid "Carrinho"
+msgstr ""
+
+#: template-parts/components/social-icons.php:10
+msgid "Instagram"
+msgstr ""
+
+#: template-parts/components/social-icons.php:11
+msgid "TikTok"
+msgstr ""
+
+#: template-parts/components/social-icons.php:12
+msgid "YouTube"
+msgstr ""
+
+#: 404.php:19
+msgid "A página que você procura não foi encontrada."
+msgstr ""
+
+#: 404.php:20
+msgid "Voltar para a página inicial"
+msgstr ""
+
+#: search.php:20
+msgid "Resultados para: %s"
+msgstr ""
+
+#: inc/customizer.php:18
+msgid "Cores do Tema"
+msgstr ""
+
+#: inc/customizer.php:27
+msgid "Cor Primária"
+msgstr ""
+
+#: inc/customizer.php:43
+msgid "Cor de Destaque"
+msgstr ""
+
+#: inc/customizer.php:59
+msgid "Hero Slider"
+msgstr ""
+
+#: inc/customizer.php:66
+msgid "Slide %d - Subtítulo"
+msgstr ""
+
+#: inc/customizer.php:77
+msgid "Slide %d - Título"
+msgstr ""
+
+#: inc/customizer.php:88
+msgid "Slide %d - Texto"
+msgstr ""
+
+#: inc/customizer.php:102
+msgid "Redes Sociais"
+msgstr ""
+
+#: inc/customizer.php:107
+msgid "Instagram URL"
+msgstr ""
+
+#: inc/customizer.php:108
+msgid "TikTok URL"
+msgstr ""
+
+#: inc/customizer.php:109
+msgid "YouTube URL"
+msgstr ""
+
+#: inc/customizer.php:134
+msgid "Barra Superior"
+msgstr ""
+
+#: inc/customizer.php:139
+msgid "Entrega discreta e frete grátis para compras acima de R$ 199"
+msgstr ""
+
+#: inc/customizer.php:145
+msgid "Mensagem da barra superior"
+msgstr ""
+
+#: inc/woocommerce-setup.php:62
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/woocommerce-setup.php:86
+msgid "WooCommerce não está ativo."
+msgstr ""
+
+#: inc/woocommerce-setup.php:91
+msgid "Produto inválido."
+msgstr ""
+
+#: inc/woocommerce-setup.php:96
+msgid "Não foi possível adicionar o produto."
+msgstr ""
+
+#: inc/woocommerce-setup.php:100
+msgid "Produto adicionado ao carrinho!"
+msgstr ""
+
+#: inc/template-functions.php:13
+msgid "Busque por produtos, marcas ou categorias"
+msgstr ""

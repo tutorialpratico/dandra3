@@ -1,0 +1,19 @@
+/**
+ * Editor Style - Dandra
+ */
+
+.editor-styles-wrapper {
+    font-family: 'Inter', sans-serif;
+    color: #211518;
+    line-height: 1.7;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3 {
+    letter-spacing: -0.03em;
+}
+
+.editor-styles-wrapper a {
+    color: #C5A059;
+}

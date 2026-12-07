@@ -1,0 +1,8 @@
+<svg viewBox="0 0 620 430" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+    <circle cx="414" cy="202" r="161" fill="#fff" fill-opacity=".18"/>
+    <path d="M191 195h242v147H191z" fill="#fff2e3"/>
+    <path d="M180 165h264v47H180z" fill="#ffd47f"/>
+    <path d="M296 165h42v177h-42z" fill="#bd2838"/>
+    <path d="M314 165c-76-9-78-78-33-79 22 0 33 25 33 79Zm8 0c76-9 78-78 33-79-22 0-33 25-33 79Z" fill="#fff1d0"/>
+    <path d="m143 303 13 27 30 4-22 21 5 30-26-15-27 15 5-30-21-21 30-4z" fill="#fff" fill-opacity=".7"/>
+</svg>

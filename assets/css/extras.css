@@ -1,0 +1,730 @@
+/**
+ * Extras - Dandra
+ * WhatsApp, +18, cookies, hero imagem, últimos produtos e página do produto
+ */
+
+/* ========================================
+   Hero Slider (somente imagem)
+   ======================================== */
+.dandra-hero-slider .slide {
+    display: block;
+    min-height: 0;
+    line-height: 0;
+}
+
+.dandra-hero-slider .slide a {
+    display: block;
+}
+
+.dandra-hero-slider .slide img {
+    width: 100%;
+    height: auto;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 26px;
+    display: block;
+}
+
+/* ========================================
+   Últimos Produtos
+   ======================================== */
+.latest-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+@media (max-width: 600px) {
+    .latest-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
+
+/* ========================================
+   Footer Bottom (texto branco sobre fundo escuro)
+   CORREÇÃO: era texto preto com important que vencia
+   todas as outras regras e ficava invisivel no fundo escuro.
+   ======================================== */
+.footer-bottom {
+    background: #0A0A0A;
+}
+
+.footer-bottom .footer-bottom-row,
+.footer-bottom .footer-bottom-row span,
+.footer-bottom .footer-bottom-row a {
+    color: #FFFFFF !important;
+}
+
+/* ========================================
+   Botão Flutuante WhatsApp
+   ======================================== */
+.dandra-whatsapp {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 9998;
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    background: #25D366;
+    color: #fff;
+    border-radius: 50%;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dandra-whatsapp:hover {
+    transform: scale(1.08);
+    color: #fff;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.32);
+}
+
+.dandra-whatsapp svg {
+    width: 30px;
+    height: 30px;
+    fill: currentColor;
+}
+
+/* ========================================
+   Balão de Conteúdo +18
+   ======================================== */
+.dandra-adult-badge {
+    position: fixed;
+    left: 22px;
+    bottom: 22px;
+    z-index: 9998;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background: rgba(20, 20, 20, 0.92);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    border-radius: 50px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.dandra-adult-badge strong {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    background: #C5A059;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.dandra-adult-badge button {
+    background: transparent;
+    border: 0;
+    color: #bbb;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 2px 4px;
+}
+
+.dandra-adult-badge button:hover {
+    color: #fff;
+}
+
+/* ========================================
+   Banner de Cookies
+   ======================================== */
+.dandra-cookie {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 9999;
+    background: #fff;
+    border-top: 1px solid #e2e2e2;
+    box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.12);
+    padding: 16px 20px;
+}
+
+.dandra-cookie-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.dandra-cookie-text {
+    flex: 1 1 320px;
+    font-size: 14px;
+    color: #444;
+    margin: 0;
+}
+
+.dandra-cookie-text a {
+    color: var(--primary, #C5A059);
+    font-weight: 600;
+}
+
+.dandra-cookie-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.dandra-cookie-accept {
+    background: var(--primary, #C5A059);
+    color: #fff;
+    border: 0;
+    padding: 10px 26px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.dandra-cookie-accept:hover {
+    opacity: 0.88;
+}
+
+/* ========================================
+   Página do Produto
+   ======================================== */
+.dandra-single-product {
+    padding: 26px 0 60px;
+}
+
+.dandra-breadcrumbs {
+    margin-bottom: 24px;
+    font-size: 13px;
+}
+
+.dandra-breadcrumbs .breadcrumb,
+.dandra-breadcrumbs .yoast-breadcrumb {
+    margin: 0;
+}
+
+.dandra-breadcrumbs a {
+    color: #6E6A63;
+    text-decoration: none;
+}
+
+.dandra-breadcrumbs a:hover {
+    color: var(--primary, #C5A059);
+}
+
+.dandra-breadcrumbs span,
+.dandra-breadcrumbs .breadcrumb_last {
+    color: #222;
+    font-weight: 600;
+}
+
+.dandra-product-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    gap: 44px;
+    align-items: start;
+}
+
+@media (max-width: 880px) {
+    .dandra-product-top {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+}
+
+/* Galeria */
+.dandra-product-gallery .woocommerce-product-gallery {
+    position: relative;
+}
+
+.dandra-product-gallery .woocommerce-product-gallery__image img {
+    width: 100%;
+    border-radius: 22px;
+    border: 1px solid #F1ECDD;
+}
+
+.dandra-product-gallery .flex-control-thumbs {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0;
+}
+
+.dandra-product-gallery .flex-control-thumbs li {
+    width: 72px;
+}
+
+.dandra-product-gallery .flex-control-thumbs img {
+    border-radius: 12px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    opacity: 0.75;
+    transition: 0.15s;
+}
+
+.dandra-product-gallery .flex-control-thumbs img.flex-active,
+.dandra-product-gallery .flex-control-thumbs img:hover {
+    border-color: var(--primary, #C5A059);
+    opacity: 1;
+}
+
+.dandra-product-gallery span.onsale {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    background: var(--primary, #C5A059);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 50px;
+}
+
+/* Resumo */
+.dandra-product-summary .product_title {
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    line-height: 1.2;
+    margin: 0 0 10px;
+}
+
+.dandra-product-summary .woocommerce-product-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #6E6A63;
+}
+
+.dandra-product-summary .star-rating {
+    color: #FFB400;
+}
+
+.dandra-product-summary p.price,
+.dandra-product-summary span.price {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 1.9rem !important;
+    font-weight: 800;
+    color: var(--primary, #C5A059) !important;
+    margin: 6px 0 14px;
+}
+
+.dandra-product-summary p.price del,
+.dandra-product-summary span.price del {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #8A857C;
+}
+
+.dandra-product-summary .installment-info {
+    font-size: 13px;
+    color: #6E6A63;
+    margin: -8px 0 14px;
+}
+
+.dandra-product-summary .woocommerce-product-details__short-description {
+    color: #6E6A63;
+    line-height: 1.65;
+    margin-bottom: 20px;
+}
+
+/* Tamanhos */
+.dandra-sizes {
+    margin: 0 0 20px;
+}
+
+.dandra-sizes .dandra-sizes-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 8px;
+    color: #2a2a2a;
+}
+
+.dandra-size-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.dandra-size-chip {
+    display: inline-grid;
+    place-items: center;
+    min-width: 44px;
+    padding: 8px 14px;
+    border: 1.5px solid #E7E2D9;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2a2a2a;
+    background: #fff;
+}
+
+/* Formulário de compra */
+.dandra-buy-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0 0 22px;
+}
+
+.dandra-buy-form .quantity-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.dandra-buy-form .quantity-row label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.dandra-buy-form .quantity input.qty,
+.dandra-buy-form input.qty {
+    width: 76px;
+    height: 48px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1.5px solid #E7E2D9;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.dandra-buy-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+@media (max-width: 480px) {
+    .dandra-buy-buttons {
+        grid-template-columns: 1fr;
+    }
+}
+
+.dandra-buy-form .single_add_to_cart_button,
+.dandra-variations .single_add_to_cart_button {
+    height: 52px;
+    background: var(--primary, #C5A059) !important;
+    color: #fff !important;
+    border: 0 !important;
+    border-radius: 50px !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    transition: 0.2s;
+}
+
+.dandra-buy-form .single_add_to_cart_button:hover,
+.dandra-variations .single_add_to_cart_button:hover {
+    opacity: 0.9;
+}
+
+.dandra-buy-form .buy-now-button,
+.dandra-variations .buy-now-button {
+    height: 52px;
+    background: var(--accent, #C5A059) !important;
+    color: #fff !important;
+    border: 0 !important;
+    border-radius: 50px !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.dandra-buy-form .buy-now-button:hover,
+.dandra-variations .buy-now-button:hover {
+    opacity: 0.9;
+}
+
+/* Formulário de variações */
+.dandra-variations table.variations {
+    width: 100%;
+    margin-bottom: 14px;
+}
+
+.dandra-variations table.variations th,
+.dandra-variations table.variations td {
+    padding: 6px 0;
+    border: 0;
+}
+
+.dandra-variations table.variations label {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.dandra-variations table.variations select {
+    width: 100%;
+    max-width: 320px;
+    padding: 12px 14px;
+    border: 1.5px solid #E7E2D9;
+    border-radius: 12px;
+    background: #fff;
+    font-size: 15px;
+}
+
+.dandra-variations .single_variation_wrap {
+    margin-top: 8px;
+}
+
+.dandra-variations .woocommerce-variation-price {
+    margin-bottom: 12px;
+}
+
+.dandra-variations .woocommerce-variation-add-to-cart {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* Cálculo de frete na página do produto */
+.dandra-shipping {
+    border: 1.5px solid #F0EAD9;
+    border-radius: 16px;
+    padding: 16px 18px;
+    margin: 0 0 20px;
+    background: #FFFDF6;
+}
+
+.dandra-shipping-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #2a2a2a;
+}
+
+.dandra-shipping-form {
+    display: flex;
+    gap: 8px;
+}
+
+.dandra-shipping-form input {
+    flex: 1;
+    padding: 12px 14px;
+    border: 1.5px solid #E7E2D9;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.dandra-shipping-form button {
+    background: #2a2a2a;
+    color: #fff;
+    border: 0;
+    padding: 12px 22px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.dandra-shipping-form button:hover {
+    background: #1a1a1a;
+}
+
+.dandra-shipping-result {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.dandra-shipping-result ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dandra-shipping-result li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px dashed #E7E2D9;
+}
+
+.dandra-shipping-result li:last-child {
+    border-bottom: 0;
+}
+
+.dandra-shipping-result .dandra-shipping-error {
+    color: var(--primary, #C5A059);
+}
+
+.dandra-shipping-result .dandra-shipping-free {
+    color: #1a9c4b;
+    font-weight: 700;
+}
+
+/* Meta do produto */
+.dandra-product-meta {
+    font-size: 13px;
+    color: #6E6A63;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.dandra-product-meta span.sku_wrapper {
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+/* Seções de conteúdo */
+.dandra-product-section {
+    margin-top: 46px;
+}
+
+.dandra-product-section-title {
+    font-size: 1.3rem;
+    margin: 0 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #F4EFE0;
+}
+
+.dandra-product-section .woocommerce-product-attributes {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.dandra-product-section .woocommerce-product-attributes th,
+.dandra-product-section .woocommerce-product-attributes td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid #F4EFE0;
+    font-size: 14px;
+}
+
+.dandra-product-section .woocommerce-product-attributes th {
+    width: 220px;
+    color: #2a2a2a;
+    font-weight: 700;
+    background: #FDFCF8;
+}
+
+/* Avaliações */
+.dandra-product-section #reviews {
+    max-width: 760px;
+}
+
+.dandra-product-section #comments .commentlist {
+    padding: 0;
+    list-style: none;
+}
+
+.dandra-product-section #review_form_wrapper {
+    margin-top: 22px;
+    background: #FDFCF8;
+    border-radius: 16px;
+    padding: 22px;
+}
+
+.dandra-product-section #review_form input:not([type="checkbox"]):not([type="submit"]),
+.dandra-product-section #review_form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #E7E2D9;
+    border-radius: 12px;
+    font-size: 14px;
+    background: #fff;
+}
+
+.dandra-product-section #review_form .submit {
+    background: var(--primary, #C5A059);
+    color: #fff;
+    border: 0;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Produtos relacionados */
+.dandra-single-product .related.products {
+    margin-top: 52px;
+}
+
+.dandra-single-product .related.products > h2 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* ==========================================================
+   Mobile: WhatsApp e selo +18 acima do menu fixo (66px)
+   ========================================================== */
+@media (max-width: 680px) {
+    .dandra-whatsapp {
+        bottom: 88px !important;
+        right: 14px !important;
+    }
+
+    .dandra-adult-badge {
+        bottom: 88px !important;
+    }
+}
+/* Complementos do card de frete */
+.dandra-shipping-description {
+    margin: 0 0 14px;
+    color: var(--muted, #6E6A63);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.dandra-shipping-form input {
+    min-width: 0;
+    background: #fff;
+}
+
+.dandra-shipping-result:empty {
+    display: none;
+}
+
+.dandra-shipping-method {
+    flex: 1;
+    min-width: 0;
+    font-weight: 600;
+}
+
+.dandra-shipping-method p {
+    margin: 4px 0 0;
+    color: var(--muted, #6E6A63);
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.dandra-shipping-cost {
+    flex: 0 0 auto;
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.dandra-shipping-result .dandra-shipping-error {
+    color: var(--error, #D32F2F);
+}
+
+@media (max-width: 480px) {
+    .dandra-shipping-form {
+        flex-direction: column;
+    }
+
+    .dandra-shipping-form button {
+        width: 100%;
+    }
+}

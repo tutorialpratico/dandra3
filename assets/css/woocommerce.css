@@ -1,0 +1,640 @@
+/**
+ * WooCommerce CSS - Dandra
+ * Ajustes e integração do WooCommerce ao tema
+ */
+
+.woocommerce-main {
+    padding: 40px 0 60px;
+}
+
+/* Breadcrumb */
+.breadcrumb,
+.woocommerce-breadcrumb {
+    margin: 0 0 25px;
+    font-size: 0.82rem;
+    color: var(--muted);
+}
+
+.woocommerce-breadcrumb a {
+    color: var(--primary);
+}
+
+.woocommerce-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* Result count e ordenação */
+.woocommerce-result-count {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.woocommerce-ordering select {
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xs);
+    background: #fff;
+}
+
+/* Loop de produtos */
+.woocommerce ul.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+.woocommerce ul.products::before,
+.woocommerce ul.products::after {
+    display: none;
+}
+
+.woocommerce ul.products li.product {
+    position: relative;
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #fff;
+    transition: 0.22s;
+    width: auto !important;
+    margin: 0 !important;
+    float: none !important;
+}
+
+.woocommerce ul.products li.product:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.woocommerce ul.products li.product .woocommerce-loop-product__link img {
+    border-radius: 12px;
+    margin: 0;
+    aspect-ratio: 1 / 1.08;
+    object-fit: cover;
+}
+
+.woocommerce ul.products li.product .woocommerce-loop-product__title {
+    min-height: 42px;
+    margin: 12px 0 8px;
+    padding: 0;
+    font-size: 0.92rem;
+    line-height: 1.35;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.woocommerce ul.products li.product .price {
+    display: block;
+    color: var(--ink);
+    font-size: 1.1rem;
+    font-weight: 900;
+}
+
+.woocommerce ul.products li.product .price del {
+    display: block;
+    color: #8A857C;
+    font-size: 0.78rem;
+    font-weight: 400;
+}
+
+.woocommerce ul.products li.product .star-rating {
+    margin: 5px 0;
+    color: #C5A059;
+    font-size: 0.75rem;
+}
+
+.woocommerce ul.products li.product .button {
+    width: 100%;
+    margin-top: 12px;
+    min-height: 39px;
+    padding: 0;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #EAD9B0 !important;
+    border-radius: 10px;
+    color: var(--primary) !important;
+    background: var(--primary-soft) !important;
+    font-size: 0.8rem;
+    font-weight: 900;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.woocommerce ul.products li.product .button:hover {
+    color: #fff !important;
+    border-color: var(--primary) !important;
+    background: var(--primary) !important;
+}
+
+.woocommerce span.onsale {
+    position: absolute;
+    top: 20px !important;
+    left: 20px !important;
+    right: auto !important;
+    min-height: 0;
+    padding: 5px 10px;
+    border-radius: 8px;
+    background: #fff;
+    color: var(--primary);
+    font-size: 0.68rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+/* Paginação WooCommerce */
+.woocommerce nav.woocommerce-pagination ul {
+    border: 0;
+    display: flex;
+    gap: 8px;
+}
+
+.woocommerce nav.woocommerce-pagination ul li {
+    border: 0;
+    margin: 0;
+}
+
+.woocommerce nav.woocommerce-pagination ul li a,
+.woocommerce nav.woocommerce-pagination ul li span {
+    min-width: 40px;
+    height: 40px;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 0 12px;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius-xs);
+    color: var(--ink) !important;
+    font-weight: 700;
+}
+
+.woocommerce nav.woocommerce-pagination ul li span.current,
+.woocommerce nav.woocommerce-pagination ul li a:hover {
+    background: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: #fff !important;
+}
+
+/* ========== PÁGINA DE PRODUTO ========== */
+.single-product .product {
+    border: 0;
+    padding: 0;
+}
+
+.single-product .product:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.woocommerce div.product .product_title {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    letter-spacing: -0.03em;
+    margin: 0 0 15px;
+}
+
+.woocommerce div.product .woocommerce-product-rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.woocommerce .star-rating {
+    color: #C5A059;
+}
+
+.woocommerce div.product p.price,
+.woocommerce div.product span.price {
+    color: var(--primary);
+    font-size: 1.7rem;
+    font-weight: 900;
+}
+
+.woocommerce div.product p.price del,
+.woocommerce div.product span.price del {
+    color: #8A857C;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.woocommerce div.product .woocommerce-product-details__short-description {
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.woocommerce .quantity .qty {
+    height: 48px;
+    padding: 0 10px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xs);
+    width: 70px;
+}
+
+.woocommerce div.product form.cart .button {
+    min-height: 48px;
+    padding: 0 30px;
+    border-radius: 12px;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.92rem;
+    transition: var(--transition);
+}
+
+.woocommerce div.product form.cart .button:hover {
+    background: var(--primary-dark);
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs {
+    padding: 0;
+    margin: 40px 0 0;
+    border-bottom: 2px solid var(--line);
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs::before {
+    border-bottom: 0;
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs li {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    margin: 0;
+    padding: 0;
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs li::before,
+.woocommerce div.product .woocommerce-tabs ul.tabs li::after {
+    display: none;
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs li a {
+    padding: 14px 20px;
+    font-weight: 700;
+    color: var(--muted);
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs li.active a {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+}
+
+.woocommerce div.product .woocommerce-tabs .panel {
+    padding: 25px 0;
+    line-height: 1.75;
+}
+
+.woocommerce div.product .related.products h2 {
+    margin: 50px 0 25px;
+}
+
+/* ========== CARRINHO ========== */
+.woocommerce table.shop_table {
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+}
+
+.woocommerce table.shop_table th {
+    background: var(--soft);
+    font-weight: 700;
+}
+
+.woocommerce table.shop_table td {
+    border-top: 1px solid var(--line);
+}
+
+.woocommerce a.remove {
+    color: var(--primary) !important;
+}
+
+.woocommerce a.remove:hover {
+    background: var(--primary);
+    color: #fff !important;
+}
+
+.woocommerce .cart-collaterals .cart_totals {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 25px;
+}
+
+.woocommerce .cart-collaterals .cart_totals h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.woocommerce .wc-proceed-to-checkout .checkout-button {
+    display: block;
+    text-align: center;
+    padding: 16px;
+    border-radius: 12px;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.woocommerce .wc-proceed-to-checkout .checkout-button:hover {
+    background: var(--primary-dark);
+}
+
+/* ========== CHECKOUT ========== */
+.woocommerce form .form-row label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+}
+
+.woocommerce form .form-row input.input-text,
+.woocommerce form .form-row textarea,
+.woocommerce form .form-row select {
+    height: 46px;
+    padding: 0 14px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xs);
+    transition: var(--transition);
+}
+
+.woocommerce form .form-row textarea {
+    height: auto;
+    padding: 12px 14px;
+}
+
+.woocommerce form .form-row input.input-text:focus,
+.woocommerce form .form-row textarea:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+#add_payment_method #payment,
+.woocommerce-cart #payment,
+.woocommerce-checkout #payment {
+    background: var(--soft);
+    border-radius: var(--radius-sm);
+}
+
+.woocommerce #payment #place_order,
+.woocommerce-page #payment #place_order {
+    background: var(--primary);
+    padding: 16px 40px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.woocommerce #payment #place_order:hover {
+    background: var(--primary-dark);
+}
+
+/* ========== MINHA CONTA ========== */
+.woocommerce-account .woocommerce-MyAccount-navigation ul {
+    display: grid;
+    gap: 5px;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation ul li a {
+    display: block;
+    padding: 12px 18px;
+    border-radius: var(--radius-xs);
+    border: 1px solid var(--line);
+    transition: var(--transition);
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation ul li.is-active a,
+.woocommerce-account .woocommerce-MyAccount-navigation ul li a:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+
+.woocommerce .woocommerce-Button,
+.woocommerce .button {
+    border-radius: var(--radius-xs) !important;
+}
+
+
+/* ==========================================================
+   AJUSTES DANDRA: Breadcrumb maior na página de produto
+   ========================================================== */
+.dandra-breadcrumbs {
+    margin: 25px 0 30px;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--ink);
+}
+
+.dandra-breadcrumbs .woocommerce-breadcrumb,
+.dandra-breadcrumbs .breadcrumb,
+.dandra-breadcrumbs .yoast-breadcrumb,
+.dandra-breadcrumbs #breadcrumbs {
+    font-size: 1rem;
+    margin: 0 0 0;
+}
+
+.dandra-breadcrumbs a,
+.dandra-breadcrumbs .woocommerce-breadcrumb a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.dandra-breadcrumbs a:hover,
+.dandra-breadcrumbs .woocommerce-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.dandra-breadcrumbs .breadcrumb_last,
+.dandra-breadcrumbs [class*="separator"] {
+    color: var(--muted);
+}
+
+/* ==========================================================
+   AJUSTES DANDRA: Galeria maior no produto (perto do título,
+   preço, botões e frete)
+   ========================================================== */
+.single-product .dandra-product-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    align-items: flex-start;
+}
+
+.single-product .dandra-product-gallery {
+    flex: 0 0 55%;
+    max-width: 55%;
+    margin: 0;
+}
+
+.single-product .dandra-product-summary {
+    flex: 1 1 0;
+    max-width: calc(45% - 35px);
+}
+
+/* Remove limitações padrão do WooCommerce */
+.woocommerce div.product div.images.woocommerce-product-gallery,
+.woocommerce div.product .dandra-product-gallery div.images {
+    width: 100%;
+    float: none;
+    margin: 0;
+}
+
+/* Imagem principal maior */
+.single-product .woocommerce-product-gallery__image img,
+.single-product .dandra-product-gallery .wp-post-image {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius, 14px);
+    object-fit: cover;
+}
+
+/* Viewport da galeria acompanha o tamanho */
+.single-product .woocommerce-product-gallery .flex-viewport {
+    width: 100%;
+}
+
+/* Thumbnails em largura total */
+.single-product .woocommerce-product-gallery .flex-control-thumbs {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 0;
+}
+
+.single-product .woocommerce-product-gallery .flex-control-thumbs li {
+    flex: 1;
+    float: none;
+    width: auto;
+    list-style: none;
+}
+
+.single-product .woocommerce-product-gallery .flex-control-thumbs li img {
+    border-radius: 8px;
+}
+
+/* Mobile: volta a empilhar */
+@media (max-width: 768px) {
+    .single-product .dandra-product-gallery,
+    .single-product .dandra-product-summary {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+/* ==========================================================
+   AJUSTES DANDRA: Aviso de login para avaliar produto
+   ========================================================== */
+.dandra-review-login-notice {
+    margin-top: 20px;
+    padding: 25px 30px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm, 12px);
+    background: var(--soft, #F9F8F6);
+    text-align: center;
+}
+
+.dandra-review-login-notice p {
+    margin: 0;
+    font-weight: 600;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.dandra-review-login-notice .button {
+    display: inline-block;
+    padding: 12px 30px;
+    background: var(--primary);
+    color: #fff !important;
+    border-radius: 10px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.dandra-review-login-notice .button:hover {
+    background: var(--primary-dark);
+}
+
+/* ==========================================================
+   CORREÇÃO: Galeria ocupando todo o espaço disponível
+   ========================================================== */
+.single-product .dandra-product-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 35px;
+    align-items: start;
+}
+
+.single-product .dandra-product-gallery,
+.single-product .dandra-product-summary {
+    flex: none;
+    max-width: none;
+    width: 100%;
+    min-width: 0;
+}
+
+.woocommerce div.product .woocommerce-product-gallery,
+.woocommerce div.product div.images.woocommerce-product-gallery {
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none;
+    margin: 0;
+}
+
+.single-product .woocommerce-product-gallery .flex-viewport {
+    width: 100% !important;
+}
+
+.single-product .woocommerce-product-gallery__image img,
+.single-product .dandra-product-gallery .wp-post-image {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+    border-radius: var(--radius, 14px);
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .single-product .dandra-product-top {
+        grid-template-columns: 1fr;
+    }
+}
+.dandra-swatches {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+.dandra-swatch {
+    border: 2px solid #E7E2D9;
+    border-radius: 10px;
+    padding: 6px;
+    background: #fff;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    transition: border-color .2s;
+}
+.dandra-swatch img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.dandra-swatch.active {
+    border-color: #C5A059;
+}
+.dandra-swatch span {
+    font-size: .75rem;
+    font-weight: 700;
+}

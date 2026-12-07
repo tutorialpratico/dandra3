@@ -1,0 +1,402 @@
+/**
+ * Dandra - Asaas Gateway for WooCommerce no checkout
+ * ---------------------------------------------------
+ *   .asaas-cc-form-wrapper, .asaas-cc-form-field, .asaas-cc-form-field-no-margin
+ *   .asaas_field_cc / .asaas_field_ticket
+ *   #asaas-cc-installments / #asaas-ticket-installments
+ *   name="asaas_cc_installments" / name="asaas_ticket_installments"
+ *   .one-click-buy-label, .one-click-buy-option, .input-radio, .radio,
+ *   .number, .bullets, .brand
+ *   .asaas-pix-instructions, .asaas-pix-instructions__list,
+ *   .asaas-pix-copy-to-clipboard, .js-pix-qr-code,
+ *   .woocommerce-order-details__asaas-pix-*
+ */
+
+:root {
+    --dandra-asaas-surface: var(--white, #FFFFFF);
+    --dandra-asaas-soft: var(--soft, #F9F8F6);
+    --dandra-asaas-line: var(--line, #E7E2D9);
+    --dandra-asaas-ink: var(--ink, #121212);
+    --dandra-asaas-muted: var(--muted, #6E6A63);
+    --dandra-asaas-primary: var(--primary, #1A1A1A);
+    --dandra-asaas-primary-dark: var(--primary-dark, #0A0A0A);
+    --dandra-asaas-accent: var(--accent, #C5A059);
+    --dandra-asaas-error: var(--error, #D32F2F);
+    --dandra-asaas-radius: var(--radius-sm, 10px);
+    --dandra-asaas-radius-xs: var(--radius-xs, 8px);
+    --dandra-asaas-shadow: var(--shadow-sm, 0 2px 8px rgba(18, 18, 18, 0.05));
+    --dandra-asaas-transition: var(--transition, 0.22s ease);
+    --dandra-asaas-font: var(--font-base, 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif);
+}
+
+/* ----------------------------------------------------------------------
+   1. Metodos de pagamento do Asaas e a caixa de campos
+   ---------------------------------------------------------------------- */
+
+.woocommerce #payment li.payment_method_asaas-credit-card > label,
+.woocommerce #payment li.payment_method_asaas-pix > label,
+.woocommerce #payment li.payment_method_asaas-ticket > label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: var(--dandra-asaas-ink);
+    cursor: pointer;
+}
+
+.woocommerce #payment li.payment_method_asaas-credit-card input[type="radio"],
+.woocommerce #payment li.payment_method_asaas-pix input[type="radio"],
+.woocommerce #payment li.payment_method_asaas-ticket input[type="radio"] {
+    accent-color: var(--dandra-asaas-primary);
+}
+
+.woocommerce #payment li.payment_method_asaas-credit-card .payment_box,
+.woocommerce #payment li.payment_method_asaas-pix .payment_box,
+.woocommerce #payment li.payment_method_asaas-ticket .payment_box {
+    margin-top: 12px;
+    padding: 18px;
+    background: var(--dandra-asaas-surface);
+    border: 1px solid var(--dandra-asaas-line);
+    border-radius: var(--dandra-asaas-radius);
+    box-shadow: var(--dandra-asaas-shadow);
+    color: var(--dandra-asaas-ink);
+    font-family: var(--dandra-asaas-font);
+}
+
+/* Triangulo do WooCommerce aponta para a cor da nova caixa. */
+.woocommerce #payment li.payment_method_asaas-credit-card .payment_box::before,
+.woocommerce #payment li.payment_method_asaas-pix .payment_box::before,
+.woocommerce #payment li.payment_method_asaas-ticket .payment_box::before {
+    border-bottom-color: var(--dandra-asaas-surface);
+}
+
+.woocommerce #payment li.payment_method_asaas-credit-card .payment_box p,
+.woocommerce #payment li.payment_method_asaas-pix .payment_box p,
+.woocommerce #payment li.payment_method_asaas-ticket .payment_box p {
+    margin: 0 0 12px;
+    line-height: 1.6;
+    color: var(--dandra-asaas-muted);
+}
+
+.woocommerce #payment li.payment_method_asaas-credit-card .payment_box p:last-child,
+.woocommerce #payment li.payment_method_asaas-pix .payment_box p:last-child,
+.woocommerce #payment li.payment_method_asaas-ticket .payment_box p:last-child {
+    margin-bottom: 0;
+}
+
+/* ----------------------------------------------------------------------
+   2. Campos de cartao de credito
+   ---------------------------------------------------------------------- */
+
+.woocommerce .asaas-cc-form-wrapper {
+    display: grid;
+    gap: 12px;
+    margin: 14px 0 0;
+}
+
+.woocommerce .asaas-cc-form-wrapper .form-row,
+.woocommerce .asaas-cc-form-wrapper .asaas-cc-form-field,
+.woocommerce .asaas-cc-form-wrapper .asaas-cc-form-field-no-margin {
+    margin: 0;
+    padding: 0;
+}
+
+.woocommerce .asaas-cc-form-wrapper .form-row-first,
+.woocommerce .asaas-cc-form-wrapper .form-row-last {
+    margin-bottom: 0;
+}
+
+.woocommerce .asaas-cc-form-wrapper label,
+.woocommerce .one-click-buy-label label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--dandra-asaas-ink);
+}
+
+.woocommerce .asaas-cc-form-wrapper label abbr.required,
+.woocommerce .one-click-buy-label label abbr.required {
+    color: var(--dandra-asaas-error);
+    text-decoration: none;
+}
+
+.woocommerce .asaas-cc-form-wrapper input.input-text,
+.woocommerce .asaas-cc-form-wrapper input[type="text"],
+.woocommerce .asaas-cc-form-wrapper input[id^="asaas-cc-"],
+.woocommerce .asaas-cc-form-wrapper input[id^="assas-cc-"],
+.woocommerce .asaas-cc-form-wrapper input[name^="asaas_cc_"] {
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    border: 1px solid var(--dandra-asaas-line);
+    border-radius: var(--dandra-asaas-radius-xs);
+    background: var(--dandra-asaas-surface);
+    color: var(--dandra-asaas-ink);
+    font-family: var(--dandra-asaas-font);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    transition: var(--dandra-asaas-transition);
+}
+
+.woocommerce .asaas-cc-form-wrapper input.input-text::placeholder,
+.woocommerce .asaas-cc-form-wrapper input[type="text"]::placeholder,
+.woocommerce .asaas-cc-form-wrapper input[id^="asaas-cc-"]::placeholder,
+.woocommerce .asaas-cc-form-wrapper input[id^="assas-cc-"]::placeholder,
+.woocommerce .asaas-cc-form-wrapper input[name^="asaas_cc_"]::placeholder {
+    color: var(--dandra-asaas-muted);
+    opacity: 1;
+}
+
+.woocommerce .asaas-cc-form-wrapper input.input-text:focus,
+.woocommerce .asaas-cc-form-wrapper input[type="text"]:focus,
+.woocommerce .asaas-cc-form-wrapper input[id^="asaas-cc-"]:focus,
+.woocommerce .asaas-cc-form-wrapper input[id^="assas-cc-"]:focus,
+.woocommerce .asaas-cc-form-wrapper input[name^="asaas_cc_"]:focus {
+    border-color: var(--dandra-asaas-primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(18, 18, 18, 0.08);
+}
+
+/* ----------------------------------------------------------------------
+   3. Select de parcelas (cartao e boleto)
+   ---------------------------------------------------------------------- */
+
+.woocommerce #payment .form-row.asaas_field_cc,
+.woocommerce #payment .form-row.asaas_field_ticket {
+    margin: 0 0 12px;
+    padding: 0;
+}
+
+.woocommerce #payment select#asaas-cc-installments,
+.woocommerce #payment select#asaas-ticket-installments,
+.woocommerce #payment select[name="asaas_cc_installments"],
+.woocommerce #payment select[name="asaas_ticket_installments"] {
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    border: 1px solid var(--dandra-asaas-line);
+    border-radius: var(--dandra-asaas-radius-xs);
+    background-color: var(--dandra-asaas-surface);
+    color: var(--dandra-asaas-ink);
+    font-family: var(--dandra-asaas-font);
+    font-size: 0.95rem;
+    transition: var(--dandra-asaas-transition);
+}
+
+.woocommerce #payment select#asaas-cc-installments:focus,
+.woocommerce #payment select#asaas-ticket-installments:focus,
+.woocommerce #payment select[name="asaas_cc_installments"]:focus,
+.woocommerce #payment select[name="asaas_ticket_installments"]:focus {
+    border-color: var(--dandra-asaas-primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(18, 18, 18, 0.08);
+}
+
+/* ----------------------------------------------------------------------
+   4. One Click Buy (cartoes salvos)
+   O plugin usa roxo #a46497 e cinza #f7f6f7; trocamos pelo carvao/dourado.
+   ---------------------------------------------------------------------- */
+
+.woocommerce .one-click-buy-label {
+    margin: 0 0 10px;
+    font-weight: 600;
+    color: var(--dandra-asaas-ink);
+}
+
+.woocommerce .one-click-buy-option {
+    position: relative;
+}
+
+/* Mantem o radio focavel em vez de display:none, para :focus-visible. */
+.woocommerce .one-click-buy-option .input-radio {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.woocommerce .one-click-buy-option .radio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    width: 100%;
+    margin: 0 0 10px;
+    padding: 14px 16px;
+    border: 1px solid var(--dandra-asaas-line);
+    border-radius: var(--dandra-asaas-radius);
+    background: var(--dandra-asaas-soft);
+    color: var(--dandra-asaas-ink);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--dandra-asaas-transition);
+}
+
+.woocommerce .one-click-buy-option .radio:hover {
+    border-color: var(--dandra-asaas-accent);
+    box-shadow: var(--dandra-asaas-shadow);
+}
+
+.woocommerce .one-click-buy-option .input-radio:checked + .radio {
+    background: var(--dandra-asaas-primary);
+    border-color: var(--dandra-asaas-primary);
+    color: var(--dandra-asaas-surface);
+}
+
+.woocommerce .one-click-buy-option .input-radio:focus-visible + .radio {
+    outline: 3px solid rgba(197, 160, 89, 0.45);
+    outline-offset: 2px;
+}
+
+.woocommerce .one-click-buy-option .number {
+    font-family: var(--dandra-asaas-font);
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+}
+
+.woocommerce .one-click-buy-option .bullets {
+    color: var(--dandra-asaas-accent);
+    letter-spacing: 0.12em;
+}
+
+.woocommerce .one-click-buy-option .input-radio:checked + .radio .bullets {
+    color: var(--dandra-asaas-accent);
+}
+
+.woocommerce .one-click-buy-option .brand {
+    width: 40px;
+    height: auto;
+    object-fit: contain;
+    filter: grayscale(1);
+    opacity: 0.7;
+    transition: var(--dandra-asaas-transition);
+}
+
+.woocommerce .one-click-buy-option .input-radio:checked + .radio .brand,
+.woocommerce .one-click-buy-option .radio:hover .brand {
+    filter: none;
+    opacity: 1;
+}
+
+/* O plugin esconde o formulario ate "Novo cartao" ser marcado. */
+.woocommerce .one-click-buy-option .asaas-cc-form-wrapper {
+    display: none;
+}
+
+.woocommerce .one-click-buy-option .input-radio:checked ~ .asaas-cc-form-wrapper {
+    display: grid;
+}
+
+/* ----------------------------------------------------------------------
+   5. Mensagens de validacao no checkout
+   ---------------------------------------------------------------------- */
+
+.woocommerce .woocommerce-error,
+.woocommerce .woocommerce-message,
+.woocommerce .woocommerce-info {
+    border-radius: var(--dandra-asaas-radius);
+    border-left: 3px solid var(--dandra-asaas-accent);
+    background: var(--dandra-asaas-soft);
+    color: var(--dandra-asaas-ink);
+    font-family: var(--dandra-asaas-font);
+}
+
+.woocommerce .woocommerce-error {
+    border-left-color: var(--dandra-asaas-error);
+}
+
+/* ----------------------------------------------------------------------
+   6. Pix: instrucoes e copia e cola (pedido recebido / ver pedido)
+   ---------------------------------------------------------------------- */
+
+.woocommerce .asaas-pix-instructions {
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.woocommerce .asaas-pix-instructions__list {
+    padding-left: 20px;
+    color: var(--dandra-asaas-muted);
+    line-height: 1.7;
+}
+
+.woocommerce .js-pix-qr-code {
+    max-width: 100%;
+    height: auto;
+    padding: 10px;
+    border: 1px solid var(--dandra-asaas-line);
+    border-radius: var(--dandra-asaas-radius);
+    background: var(--dandra-asaas-surface);
+    box-shadow: var(--dandra-asaas-shadow);
+}
+
+.woocommerce .asaas-pix-copy-to-clipboard p {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    min-height: 46px;
+    margin: 0 0 10px;
+    padding: 10px 12px;
+    overflow-x: auto;
+    white-space: nowrap;
+    border: 1px solid var(--dandra-asaas-line);
+    border-radius: var(--dandra-asaas-radius-xs);
+    background: var(--dandra-asaas-soft);
+    color: var(--dandra-asaas-ink);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.82rem;
+}
+
+.woocommerce .woocommerce-order-details__asaas-pix-button,
+.woocommerce .woocommerce-order-details__asaas-pix-button.button {
+    padding: 12px 18px;
+    border: 1px solid var(--dandra-asaas-primary);
+    border-radius: var(--dandra-asaas-radius-xs);
+    background: var(--dandra-asaas-primary);
+    color: var(--dandra-asaas-surface);
+    font-family: var(--dandra-asaas-font);
+    font-weight: 700;
+    transition: var(--dandra-asaas-transition);
+}
+
+.woocommerce .woocommerce-order-details__asaas-pix-button:hover,
+.woocommerce .woocommerce-order-details__asaas-pix-button.button:hover {
+    border-color: var(--dandra-asaas-primary-dark);
+    background: var(--dandra-asaas-primary-dark);
+    color: var(--dandra-asaas-surface);
+}
+
+/* ----------------------------------------------------------------------
+   7. Responsivo e acessibilidade
+   ---------------------------------------------------------------------- */
+
+@media (max-width: 600px) {
+    .woocommerce #payment li.payment_method_asaas-credit-card .payment_box,
+    .woocommerce #payment li.payment_method_asaas-pix .payment_box,
+    .woocommerce #payment li.payment_method_asaas-ticket .payment_box {
+        padding: 14px;
+    }
+
+    .woocommerce .one-click-buy-option .radio {
+        padding: 12px 14px;
+    }
+
+    .woocommerce .asaas-pix-instructions__list {
+        margin-left: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .woocommerce .asaas-cc-form-wrapper input,
+    .woocommerce #payment select[id^="asaas-"],
+    .woocommerce .one-click-buy-option .radio,
+    .woocommerce .one-click-buy-option .brand,
+    .woocommerce .woocommerce-order-details__asaas-pix-button {
+        transition: none;
+    }
+}

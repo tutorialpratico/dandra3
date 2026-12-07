@@ -1,0 +1,167 @@
+/**
+ * Footer CSS - Dandra
+ */
+
+.site-footer {
+    color: #EAE3D5;
+    background: #C5A059;
+}
+
+.footer-grid {
+    padding: 48px 0 34px;
+    display: grid;
+    grid-template-columns: 1.6fr repeat(3, 1fr);
+    gap: 40px;
+}
+
+.site-footer .brand {
+    color: #fff;
+}
+
+.site-footer .brand em {
+    color: #F4E6C3;
+}
+
+.site-footer .brand-mark {
+    box-shadow: none;
+}
+
+.footer-brand p {
+    max-width: 310px;
+    color: #D4AF37;
+    font-size: 0.87rem;
+    line-height: 1.65;
+}
+
+.socials {
+    display: flex;
+    gap: 9px;
+}
+
+.socials a {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.42);
+    border-radius: 9px;
+    color: #fff;
+    font-size: 0.76rem;
+    font-weight: 800;
+}
+
+.socials a:hover {
+    color: var(--primary);
+    background: #fff;
+}
+
+.site-footer h3 {
+    margin: 3px 0 14px;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.footer-links {
+    display: grid;
+    gap: 10px;
+    color: #D4AF37;
+    font-size: 0.84rem;
+}
+
+.footer-links a {
+    color: #D4AF37;
+}
+
+.footer-links a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-widget-title {
+    margin: 3px 0 14px;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.footer-bottom {
+    padding: 17px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.28);
+    color: #FFFFFF;
+    font-size: 0.77rem;
+}
+
+.footer-bottom-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Menu mobile fixo */
+.mobile-nav {
+    display: none;
+}
+
+
+/* ==========================================================
+   FOOTER BOTTOM - texto branco (© + pagamentos)
+   ========================================================== */
+.footer-bottom,
+.site-footer .footer-bottom,
+.footer-bottom span,
+.footer-bottom a,
+.footer-bottom-row,
+.footer-bottom-row span {
+    color: #FFFFFF !important;
+}
+
+.footer-bottom a:hover {
+    color: #D4AF37 !important;
+}
+
+/* ==========================================================
+   REDES SOCIAIS do footer - caixinhas SVG
+   ========================================================== */
+.site-footer .socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.site-footer .socials a {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(234, 227, 213, 0.3);
+    border-radius: 10px;
+    color: #EAE3D5;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.site-footer .socials a:hover {
+    background: #C5A059;
+    border-color: #C5A059;
+    color: #121212;
+}
+
+.site-footer .socials a svg {
+    display: block;
+}
+
+
+/* ==========================================================
+   FOOTER BOTTOM - TEXTO BRANCO REFORCADO
+   © + texto de pagamentos em branco puro.
+   ========================================================== */
+.site-footer .footer-bottom,
+.footer-bottom,
+.site-footer .footer-bottom .footer-bottom-row,
+.footer-bottom .footer-bottom-row,
+.site-footer .footer-bottom span,
+.footer-bottom span,
+.site-footer .footer-bottom p,
+.footer-bottom p {
+    color: #FFFFFF !important;
+}
